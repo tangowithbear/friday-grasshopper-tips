@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grasshopper Friday Tips — Marina Smirnova</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#171820;font:16px Arial,sans-serif;--blue:#002bcb}header,footer,.row{display:flex;align-items:center;justify-content:space-between}header,footer{margin:0 4vw;height:11svh;min-height:64px}header{border-bottom:1px solid #ddd;font-weight:600;letter-spacing:-.04em;font-size:clamp(17px,2vw,26px)}header span{display:flex;align-items:center;gap:12px}i{width:24px;height:24px;display:inline-block;background:repeating-linear-gradient(115deg,var(--blue) 0 3px,transparent 3px 5px);border-radius:50%}button{background:white;border:1px solid #ccc;padding:11px 17px;border-radius:30px;font:14px Arial;cursor:pointer;color:inherit}button:hover:enabled,button.active{background:var(--blue);color:white;border-color:var(--blue)}button:disabled{opacity:.35;cursor:default}
+main{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}article{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;padding:4svh 4vw;display:grid;grid-template-columns:61% 1fr;gap:5vw;align-items:center;min-height:78svh}figure{position:relative;margin:0;height:70svh;background:#f2f4fb;display:grid;place-items:center;overflow:hidden}svg,img{width:100%;height:100%;position:absolute;object-fit:contain}figure button{position:absolute;bottom:16px;left:16px;border:0}small,output{font:13px monospace;letter-spacing:.04em;color:var(--blue)}h1{font-size:clamp(40px,5.2vw,90px);line-height:.98;font-weight:500;letter-spacing:-.065em;margin:28px 0}p{font-size:clamp(16px,1.35vw,22px);line-height:1.55;max-width:38ch;color:#494b51}address{font:14px Arial;margin-top:32px}footer{border-top:1px solid #ddd;gap:3vw}nav{display:flex;gap:8px}nav button{font-size:24px;padding:6px 16px}progress{flex:1;height:3px;border:0;appearance:none;background:#eee;accent-color:var(--blue)}progress::-webkit-progress-bar{background:#eee}progress::-webkit-progress-value{background:var(--blue)}dialog{width:min(450px,94vw);padding:24px;border:0}dialog::backdrop{background:#10173166}dialog>button{display:block;width:100%;border-radius:0;text-align:left;border:0;border-top:1px solid #eee;padding:18px 4px;font-size:18px}.row{margin-bottom:20px}
+@media(max-width:760px){header,footer{height:8svh;min-height:56px}article{display:block;padding:2svh 5vw;min-height:84svh}figure{height:41svh;margin-bottom:3svh}h1{margin:12px 0;font-size:38px}p{margin:10px 0;max-width:none;line-height:1.4}address{margin-top:16px}header span{gap:6px}header button{padding:9px 12px}footer{position:sticky;bottom:0;background:white}}
+
+header,footer{height:8svh;min-height:58px}
+footer{position:sticky;bottom:0;background:white}
+article{display:block;min-width:0;padding:2svh 4vw;min-height:84svh}
+figure,section{width:min(100%,1080px, max(760px,102svh));margin:auto}
+figure{height:auto;aspect-ratio:16/9;max-height:54svh;background-color:#f3f5fc;background-image:radial-gradient(#d5daee .75px,transparent .9px);background-size:18px 18px}
+section{padding:18px 0 6px}
+h1{font-size:clamp(30px,3vw,44px);margin:9px 0 10px;letter-spacing:-.05em}
+p{font-size:clamp(16px,1.22vw,19px);max-width:85ch;line-height:1.45;margin:0}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px}
+address{margin:0;color:#525664;font-size:13px;line-height:1.55}
+a,.comments{color:var(--blue)}.comments{white-space:nowrap;padding:9px 15px}
+#thread{width:min(540px,100%);margin:0 0 0 auto;height:100dvh;max-height:100dvh;max-width:100%;padding:26px}
+#thread h2{font-size:28px;letter-spacing:-.04em}#thread p{font-size:15px;margin-bottom:16px}
+textarea{width:100%;font:16px Arial;resize:vertical;min-height:100px;padding:12px;border:1px solid #bbb;margin-bottom:8px}
+#messages p{border-top:1px solid #ddd;padding-top:16px;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:620px){figure{width:calc(100% + 8vw);margin-left:-4vw}section{padding-top:24px}.meta{align-items:start;flex-wrap:wrap}address{max-width:100%}figure button{bottom:8px;left:8px;font-size:12px;padding:7px 10px}}
+figure{background:#f5f6f8;cursor:zoom-in}figure img{inset:0}figure:focus-visible{outline:2px solid var(--blue)}#zoom{width:98vw;height:96dvh;max-width:none;max-height:none;padding:0;background:#f7f8fb;cursor:zoom-out}#zoom button{position:absolute;right:12px;top:12px}#zoom img{inset:0}small{text-transform:uppercase}main{align-items:flex-start}article{min-height:0}body{margin:0;min-height:100svh;display:flex;flex-direction:column}footer{margin-top:auto}section{padding-bottom:14px}h1{line-height:1.04}header,footer{flex-shrink:0}@media(max-width:480px){header span{font-size:15px}header button{font-size:13px}i{width:18px;height:18px}}
+main{width:100%;min-width:0}figure{max-height:51svh}body{overflow-x:hidden}
+@media(max-width:620px){figure{max-height:50svh}article:first-child figure{aspect-ratio:4/5}section{padding-top:16px}article{padding-bottom:0}.meta{align-items:center}address{font-size:12px}.comments{padding:8px 11px}}
+
+body{height:100dvh;min-height:0;overflow:hidden}main{flex:1;align-items:stretch}article{overflow-y:auto;scrollbar-width:thin;padding-bottom:24px}figure{height:min(51svh,52vw);aspect-ratio:auto}figure video,#zoom video{width:100%;height:100%;object-fit:contain;position:absolute;inset:0}figure button{left:auto;right:10px;bottom:10px;padding:8px 12px;box-shadow:0 1px 5px #0002}
+#zoom button{z-index:2}#zoom{overflow:hidden}#zoom img{object-fit:contain}p+p{margin-top:.55em}p{overflow-wrap:anywhere}dialog{border-radius:14px;max-height:85dvh}dialog .row{margin:0;padding:12px 0;position:sticky;top:0;background:white}#menu{padding-top:0;width:min(520px,96vw)}#menu>button{padding:14px 10px;display:flex;gap:18px;font-size:16px}#menu b{font:14px monospace}footer{position:static}progress{cursor:pointer}a.comments{text-decoration:none;border:1px solid #ccc;border-radius:22px;font-size:14px}a.comments:hover{background:var(--blue);color:white}button:focus-visible, a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media(max-width:620px){figure{height:56.25vw}article:first-child figure{height:49svh}article{padding-bottom:24px}header span{letter-spacing:-.04em}nav button{padding:6px 13px}}
+</style>
+<header><span><i></i>Grasshopper Friday Tips</span><button id="openIndex">☰ &nbsp; Index</button></header>
+<main aria-label="Tips"></main>
+<footer><output></output><progress aria-label="Reading progress"></progress><nav><button aria-label="Previous post">←</button><button aria-label="Next post">→</button></nav></footer>
+<dialog id="menu" aria-label="Tip index"><div class="row"><strong>Index · 50 tips</strong><button aria-label="Close index">✕</button></div></dialog>
+<dialog id="zoom" aria-label="Expanded visual"><button aria-label="Close image">✕</button></dialog>
+<script src="tips.js"></script>
+<script>
+const $=q=>document.querySelector(q), main=$('main'), menu=$('#menu'), zoom=$('#zoom');
+const [prev,next]=document.querySelectorAll('nav button');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let current=0,expanded=null;
+const el=(tag,str)=>{const a=document.createElement(tag); if(str)a.textContent=str;return a};
+const cards=posts.map((p,n)=>{
+ const a=el('article'),f=el('figure'),s=el('section'),meta=el('div'),by=el('address');
+ a.setAttribute('aria-label',p.no+' '+p.title);meta.className='meta';
+ s.append(el('small',p.no+'  /  '+p.topic),el('h1',p.title));
+ for(const line of p.lines){
+   const para=el('p',line);
+   if(p.link&&line.startsWith('See the list')){const link=el('a',line);link.href=p.link;link.target='_blank';link.rel='noopener';para.replaceChildren(link)}
+   s.append(para)
+ }
+ by.textContent='Originally published on LinkedIn by Marina\u00a0Smirnova';
+ if(p.date){const t=el('time',new Date(p.date+'T12:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).replaceAll(' ','\u00a0'));t.dateTime=p.date;by.append(' on\u00a0',t)}
+ const comments=el('a','Comments');comments.className='comments';comments.target='_blank';comments.rel='noopener';
+ comments.href='https://github.com/tangowithbear/grasshopper-friday-tips/issues?q='+encodeURIComponent('is:issue "Tip '+p.no+'" in:title');
+ comments.title='View GitHub issues for Tip '+p.no;
+ meta.append(by,comments);s.append(meta);a.append(f,s);main.append(a);
+ const item=el('button');item.append(el('b',p.no),p.title);item.onclick=()=>{menu.close();go(n)};menu.append(item);
+ const show=()=>{if(!f.firstElementChild)return;expanded=f;zoom.append(f.firstElementChild);zoom.showModal()};
+ const video=p.media.endsWith('.mp4');
+ if(!video){f.tabIndex=0;f.role='button';f.setAttribute('aria-label','Enlarge '+p.title);f.onclick=show;f.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();show()}}}
+ return {a,f,item,video}
+});
+zoom.onclick=e=>{if(e.target.tagName!=='VIDEO')zoom.close()};
+zoom.onclose=()=>{if(expanded){expanded.prepend(zoom.lastElementChild);expanded=null}};
+const parts={'27':3,'40':5}, animations=new Map();
+async function loadAnimation(m,p){
+ const src=p.media;
+ if(!animations.has(src)){
+   const files=Array.from({length:parts[p.no]},async(_,i)=>{
+     const response=await fetch(src+'.'+i);
+     if(!response.ok)throw Error('Missing animation part');
+     return response.blob()
+   });
+   animations.set(src,Promise.all(files).then(data=>URL.createObjectURL(new Blob(data,{type:'image/gif'}))))
+ }
+ m.alt='Loading animation…';
+ try{m.src=await animations.get(src);m.alt=p.title}
+ catch{animations.delete(src);m.alt='Animation unavailable. Reload to try again.'}
+}
+function update(n){
+ current=n;prev.disabled=n===0;next.disabled=n===posts.length-1;
+ $('output').textContent=posts[n].no+' / '+posts.length;
+ $('progress').max=posts.length;$('progress').value=n+1;
+ document.title=posts[n].title+' · Grasshopper Friday Tips';
+ cards.forEach(({a,f,item,video},i)=>{
+   a.inert=i!==n;item.classList.toggle('active',i===n);
+   if(expanded===f)return;
+   if(Math.abs(i-n)>1||(parts[posts[i].no]&&i!==n)){f.replaceChildren();return}
+   if(!f.firstChild){
+     const m=el(video?'video':'img');m.setAttribute('aria-label',posts[i].title);
+     if(video){m.controls=true;m.loop=true;m.muted=true;m.playsInline=true;m.preload='metadata'}
+     else m.alt=posts[i].title+' — '+posts[i].topic+' example';
+     if(parts[posts[i].no]&&location.protocol!=='file:')loadAnimation(m,posts[i]);
+     else m.src=posts[i].media;
+     f.append(m)
+   }
+   if(video){if(i===n&&!reduced.matches)f.firstChild.play().catch(()=>{});else f.firstChild.pause()}
+ });
+}
+function go(n,instant=false){
+ if(!posts[n])return;
+ if(zoom.open)zoom.close();
+ update(n);cards[n].a.scrollTop=0;
+ main.scrollTo({left:main.clientWidth*n,behavior:instant||reduced.matches?'instant':'smooth'});
+ history.replaceState(null,'','#'+posts[n].id)
+}
+function follow(){go(Math.max(0,posts.findIndex(p=>p.id===location.hash.slice(1))),true)}
+onhashchange=follow;onresize=()=>main.scrollLeft=current*main.clientWidth;
+main.onscroll=()=>{
+ const n=Math.round(main.scrollLeft/main.clientWidth);
+ if(posts[n]&&n!==current&&Math.abs(main.scrollLeft-n*main.clientWidth)<1){
+ update(n);cards[n].a.scrollTop=0;history.replaceState(null,'','#'+posts[n].id)}
+};
+prev.onclick=()=>go(current-1);next.onclick=()=>go(current+1);
+$('#openIndex').onclick=()=>{menu.showModal();cards[current].item.scrollIntoView({block:'center'});cards[current].item.focus({preventScroll:true})};
+menu.querySelector('button').onclick=()=>menu.close();
+$('progress').onclick=e=>go(Math.min(posts.length-1,Math.floor(posts.length*e.offsetX/e.target.clientWidth)));
+onkeydown=e=>{if(menu.open||zoom.open||e.target.tagName==='VIDEO'||e.altKey||e.ctrlKey||e.metaKey)return;
+if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();go(current+(e.key==='ArrowRight'?1:-1))}};
+follow();
+</script></html>
