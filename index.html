@@ -14,17 +14,18 @@ article{display:block;min-width:0;padding:2svh 4vw;min-height:84svh}
 figure,section{width:min(100%,1080px, max(760px,102svh));margin:auto}
 figure{height:auto;aspect-ratio:16/9;max-height:54svh;background-color:#f3f5fc;background-image:radial-gradient(#d5daee .75px,transparent .9px);background-size:18px 18px}
 section{padding:18px 0 6px}
+section{--outer-gap:36px}
 section small{display:block}
 section h1{
-  --title-gap:12px;
-  margin:calc(2 * var(--title-gap)) 0 var(--title-gap);
+  margin:var(--outer-gap) 0 calc(var(--outer-gap) / 2);
   font-size:clamp(20px,1.8vw,28px);
   text-transform:uppercase;
   letter-spacing:-.015em;
   line-height:1.15;
 }
 p{font-size:clamp(16px,1.22vw,19px);max-width:85ch;line-height:1.45;margin:0}
-.meta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:32px}
+section .meta{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-top:var(--outer-gap)}
+@media(min-width:621px){section .meta .comments{margin-top:-7px}}
 address{margin:0;color:#525664;font-size:13px;line-height:1.55}
 a,.comments{color:var(--blue)}.comments{white-space:nowrap;padding:9px 15px}
 #thread{width:min(540px,100%);margin:0 0 0 auto;height:100dvh;max-height:100dvh;max-width:100%;padding:26px}
@@ -37,7 +38,7 @@ main{width:100%;min-width:0}figure{max-height:51svh}body{overflow-x:hidden}
 @media(max-width:620px){figure{max-height:50svh}article:first-child figure{aspect-ratio:4/5}section{padding-top:16px}article{padding-bottom:0}.meta{align-items:center}address{font-size:12px}.comments{padding:8px 11px}}
 
 body{height:100dvh;min-height:0;overflow:hidden}main{flex:1;align-items:stretch}article{overflow-y:auto;scrollbar-width:thin;padding-bottom:24px}figure{height:min(51svh,52vw);aspect-ratio:auto}figure video,#zoom video{width:100%;height:100%;object-fit:contain;position:absolute;inset:0}figure button{left:auto;right:10px;bottom:10px;padding:8px 12px;box-shadow:0 1px 5px #0002}
-#zoom button{z-index:2}#zoom{overflow:hidden}#zoom img{object-fit:contain}p+p{margin-top:.55em}p{overflow-wrap:anywhere}dialog{border-radius:14px;max-height:85dvh}dialog .row{margin:0;padding:12px 0;position:sticky;top:0;background:white}#menu{padding-top:0;width:min(520px,96vw)}#menu>button{padding:14px 10px;display:flex;gap:18px;font-size:16px}#menu b{font:14px monospace}footer{position:static}progress{cursor:pointer}a.comments{text-decoration:none;border:1px solid #ccc;border-radius:22px;font-size:14px}a.comments:hover{background:var(--blue);color:white}button:focus-visible, a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+#zoom button{z-index:2}#zoom{overflow:hidden}#zoom img{object-fit:contain}p+p{margin-top:4px}p{overflow-wrap:anywhere}dialog{border-radius:14px;max-height:85dvh}dialog .row{margin:0;padding:12px 0;position:sticky;top:0;background:white}#menu{padding-top:0;width:min(520px,96vw)}#menu>button{padding:14px 10px;display:flex;gap:18px;font-size:16px}#menu b{font:14px monospace}footer{position:static}progress{cursor:pointer}a.comments{text-decoration:none;border:1px solid #ccc;border-radius:22px;font-size:14px}a.comments:hover{background:var(--blue);color:white}button:focus-visible, a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 @media(max-width:620px){figure{height:56.25vw}article:first-child figure{height:49svh}article{padding-bottom:24px}header span{letter-spacing:-.04em}nav button{padding:6px 13px}}
 </style>
 <header><span><i></i>Grasshopper Friday Tips</span><button id="openIndex">☰ &nbsp; Index</button></header>
