@@ -191,7 +191,7 @@ const posts = [
   {
     "no": "18",
     "id": "tip-18",
-    "date": null,
+    "date": "2024-07-12",
     "topic": "Path Mapper",
     "media": "media/18.jpg",
     "lines": [
