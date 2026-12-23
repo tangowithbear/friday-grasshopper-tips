@@ -51,7 +51,7 @@ const posts = [
     "topic": "Relative Item",
     "media": "media/05.jpg",
     "lines": [
-      "Beauty often lies not just in elements, but in their relationships. When connecting elements within a regular data structure, explore the Relative Item component. It links the items based on provided data tree notation."
+      "Beauty often lies not just in elements, but in their relationship. When connecting elements within a regular data structure, explore the Relative Item component. It links the items based on provided data tree notation."
     ],
     "title": "A way to connect"
   },
