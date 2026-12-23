@@ -73,7 +73,7 @@ const cards=posts.map((p,n)=>{
      const [before,word,after]=line.split(/\b(weapon)\b/);
      para.replaceChildren(before,el('s',word),after);
    }
-   if(p.link&&line.startsWith('See the list')){const link=el('a',line);link.href=p.link;link.target='_blank';link.rel='noopener';para.replaceChildren(link)}
+   if(p.link&&line===p.lines[p.lines.length-1]){const link=el('a',line);link.href=p.link;link.target='_blank';link.rel='noopener';para.replaceChildren(link)}
    s.append(para)
  }
  by.textContent='Originally published on LinkedIn by Marina\u00a0Smirnova';
