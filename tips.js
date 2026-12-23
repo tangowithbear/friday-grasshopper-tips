@@ -376,8 +376,9 @@ const posts = [
     "lines": [
       "In Grasshopper, operators aren’t just for numbers.",
       "You can add, subtract, and multiply points, vectors, and even colours.",
-      "Link to David Rutten’s classic explanation below 👇"
+      "Read David Rutten’s classic explanation of Grasshopper operators"
     ],
+    "link": "https://www.grasshopper3d.com/forum/topics/specific-operators-addition-subtraction-multiplication-etc",
     "title": "Operate Everything"
   },
   {
