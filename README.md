@@ -1,10 +1,10 @@
 # Friday Grasshopper Tips
 
-[Open the website](https://tangowithbear.github.io/grasshopper-friday-tips/)
+[Open the website](https://tangowithbear.github.io/friday-grasshopper-tips/)
 
 50 illustrated Grasshopper tips by Marina Smirnova, originally published on LinkedIn.
 
-Swipe horizontally, use the left and right arrow keys, or open the index to jump to a tip. Select a visual to enlarge it. Each tip has its own link, for example [#50 · Minimum Spanning Tree](https://tangowithbear.github.io/grasshopper-friday-tips/#tip-50).
+Swipe horizontally, use the left and right arrow keys, or open the index to jump to a tip. Select a visual to enlarge it. Each tip has its own link, for example [#50 · Minimum Spanning Tree](https://tangowithbear.github.io/friday-grasshopper-tips/#tip-50).
 
 ## Project files
 
