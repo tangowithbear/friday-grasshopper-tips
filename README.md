@@ -1,4 +1,4 @@
-# Grasshopper Friday Tips
+# Friday Grasshopper Tips
 
 [Open the website](https://tangowithbear.github.io/grasshopper-friday-tips/)
 
