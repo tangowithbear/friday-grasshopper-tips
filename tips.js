@@ -29,7 +29,7 @@ const posts = [
     "topic": "Graft",
     "media": "media/03.jpg",
     "lines": [
-      "Graft operations offer a simple yet powerful solution for securing your data flow. Occasionally, data becomes corrupted along the way. By grafting your list at the start, each item gets its own \"container,\" allowing for separate operations.This ensures that if something goes wrong, it won't impact its neighbours. Here's a quick example: a heatmap created from a long list of large numbers (coming outside of grasshopper) : results with and without grafting. 📊"
+      "Graft operations offer a simple yet powerful solution for securing your data flow. Occasionally, data becomes corrupted along the way. By grafting your list at the start, each item gets its own \"container,\" allowing for separate operations.This ensures that if something goes wrong, it won't impact its neighbours. Here's a quick example: a heatmap created from a long list of large numbers (coming outside of grasshopper). Results with and without grafting. 📊"
     ],
     "title": "The Power of Graft"
   },
