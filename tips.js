@@ -59,10 +59,10 @@ const posts = [
     "no": "06",
     "id": "tip-06",
     "date": "2024-02-02",
-    "topic": "Relative Items 2",
+    "topic": "Relative Item 2",
     "media": "media/06.jpg",
     "lines": [
-      "Follow-up from last week's tip: When connecting items from two separate trees, use the Relative Items 2 component. This component links items from different trees using the provided data tree notation, which is particularly useful for space structures."
+      "Follow-up from last week's tip: When connecting items from two separate trees, use the Relative Item 2 component. This component links items from different trees using the provided data tree notation, which is particularly useful for space structures."
     ],
     "title": "It takes two"
   },
