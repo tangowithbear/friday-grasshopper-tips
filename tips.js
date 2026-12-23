@@ -180,7 +180,7 @@ const posts = [
   {
     "no": "17",
     "id": "tip-17",
-    "date": null,
+    "date": "2024-05-24",
     "topic": "Vectors",
     "media": "media/17.gif",
     "lines": [
