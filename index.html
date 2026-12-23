@@ -69,6 +69,10 @@ const cards=posts.map((p,n)=>{
  s.append(el('small',p.no+'  /  '+p.topic),el('h1',p.title));
  for(const line of p.lines){
    const para=el('p',line);
+   if(p.id==='tip-28' && /\bweapon\b/.test(line)){
+     const [before,word,after]=line.split(/\b(weapon)\b/);
+     para.replaceChildren(before,el('s',word),after);
+   }
    if(p.link&&line.startsWith('See the list')){const link=el('a',line);link.href=p.link;link.target='_blank';link.rel='noopener';para.replaceChildren(link)}
    s.append(para)
  }
